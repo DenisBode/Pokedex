@@ -84,4 +84,4 @@ Contributions, issues, and feature requests are welcome!
 Please open an issue to discuss any significant change before submitting a Pull Request.
 
 ## 📄 License
-Distributed under the MIT License. *(Placeholder — no `LICENSE` file is committed yet; add one to make this official.)*
+Distributed under the MIT License. See `LICENSE` for more information.
