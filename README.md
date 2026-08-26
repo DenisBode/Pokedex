@@ -85,3 +85,6 @@ Please open an issue to discuss any significant change before submitting a Pull 
 
 ## 📄 License
 Distributed under the MIT License. See `LICENSE` for more information.
+
+## ⚠️ Disclaimer
+This is a non-commercial **learning project**. The MIT license covers **this repository's own source code only** — it does not grant any rights to third-party content. Pokémon and all related names, artwork and sprites are trademarks of **Nintendo / Game Freak / The Pokémon Company** and are used here for **educational purposes only**. Pokémon data and images are provided by the [PokeAPI](https://pokeapi.co/). This project is **not affiliated with or endorsed by Nintendo**.
